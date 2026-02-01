@@ -1,0 +1,46 @@
+{
+  "name": "devjobs",
+  "version": "1.0.0",
+  "description": "Portal de Trabajo con NodeJs - Handlebars - Mongose",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon ./index.js",
+    "desarrollo": "concurrently \"npm run dev\" \"npm run watch\" ",
+    "start": "node ./index.js",
+    "watch": "webpack --watch --mode development"
+  },
+  "author": "Fernando Rocha",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "bcrypt": "^6.0.0",
+    "concurrently": "^9.2.1",
+    "connect-flash": "^0.1.1",
+    "connect-mongo": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "express-handlebars": "^8.0.4",
+    "express-session": "^1.18.2",
+    "express-validator": "^7.3.1",
+    "http-errors": "^2.0.1",
+    "mongoose": "^9.0.1",
+    "mongose": "^0.0.2-security",
+    "multer": "^2.0.2",
+    "nodemailer": "^7.0.12",
+    "nodemailer-express-handlebars": "^4.0.0",
+    "passport": "^0.7.0",
+    "passport-local": "^1.0.0",
+    "shortid": "^2.2.17",
+    "slug": "^2.1.1",
+    "sweetalert2": "^11.26.17"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.5",
+    "@babel/preset-env": "^7.28.5",
+    "babel-loader": "^10.0.0",
+    "nodemon": "^3.1.11",
+    "webpack": "^5.104.1",
+    "webpack-cli": "^6.0.1"
+  }
+}

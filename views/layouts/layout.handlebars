@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:400,700,900" rel="stylesheet">
+    <link rel="stylesheet" href="/css/trix.css">
+    <link rel="stylesheet" href="/css/app.css">
+
+    <title>{{nombrePagina}}</title>
+</head>
+<body>
+    <div class="nombre-sitio contenedor">
+        <h1>
+            <a href="/">DevJobs</a>
+        </h1>
+
+        {{#if barra}}
+            <div class="buscador">
+                <form action="/buscador" method="POST">
+                    <input type="text" class="buscar" name="q" placeholder="Buscar Trabajo">
+                    <input type="submit" value="Buscar">
+                </form>
+                {{!-- {{#if boton}}
+                    <button>Publicar Trabajo</button>
+                {{/if}} --}}
+            </div>
+        {{/if}}
+
+        <nav class="navegacion">
+            {{#if cerrarSesion}}
+                <div class="cerrar-sesion">
+                    <span>Hola, {{nombre}} </span>
+                    {{#if Imagen}}
+                        <img src="/uploads/perfiles/{{Imagen}}" alt="Imagen Usuario" class="admin-perfil">
+                    {{/if}}
+                    <a href="/administracion" style="margin-left: 10px;">Administración</a>
+                    <a href="/cerrar-sesion">Cerrar Sesión</a>
+                </div>
+            {{else}}
+                {{!-- <a href="/crear-cuenta">Crear Cuenta</a>
+                <a href="/iniciar-sesion">Iniciar Sesión</a> --}}
+            {{/if}}
+        </nav>
+    </div>
+
+    <header class="site-header contenedor separador">
+        <h2>{{nombrePagina}}</h2>
+
+        {{#if tagLine}}
+            <p class="tagline">{{tagLine}}</p>
+        {{/if}}
+
+        {{#if boton}}
+            <a href="/vacantes/nueva" class="btn btn-azul">Publicar Nueva Vacante</a>
+        {{/if}}
+    </header>
+
+    <div class="contenido-principal contenedor">
+        {{#if mensajes}}
+            <div class="alertas">
+                {{#mostrarAlertas mensajes}}
+                {{/mostrarAlertas}}
+            </div>
+        {{/if}}
+        {{{body}}}
+    </div>
+
+    <script src="/js/trix.js"></script>
+    <script src="/dist/bundle.js"></script>
+</body>
+</html>

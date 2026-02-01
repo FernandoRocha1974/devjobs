@@ -1,0 +1,22 @@
+<main class="lista-candidatos">
+    <h2>Lista de Candidatos</h2>
+
+    {{#if candidatos.length}}
+        <div class="panel-candidatos">
+            {{#each candidatos}}
+                <div class="candidato">
+                    <div class="caja">
+                        <h3>{{nombre}}</h3>
+                        <p class="puesto">Email:{{email}}</p>
+                    </div>
+
+                    <div class="caja">
+                        <a href="/uploads/cv/{{cv}}" target="_blank" class="btn btn-verde">Ver CV</a>
+                    </div>
+                </div>
+            {{/each}}
+        </div>
+    {{else}}
+        <p class="no-hay-candidatos">No hay candidatos para esta vacante aún</p>
+    {{/if}}
+</main>

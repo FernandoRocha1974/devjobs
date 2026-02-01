@@ -1,0 +1,51 @@
+<main class="contenedor">
+    <form action="/crear-cuenta" method="POST" class="default-form">
+        <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input 
+                type="text" 
+                id="nombre" 
+                name="nombre" 
+                placeholder="Tu Nombre"
+            >
+        </div>
+
+        <div class="campo">
+            <label for="email">E-mail</label>
+            <input 
+                type="email" 
+                id="email" 
+                name="email" 
+                placeholder="Tu E-mail"
+            >
+        </div>
+
+        <div class="campo">
+            <label for="password">Password</label>
+            <input 
+                type="password" 
+                id="password" 
+                name="password" 
+                placeholder="Tu Password"
+            >
+        </div>
+
+        <div class="campo">
+            <label for="confirmar_password">Confirmar</label>
+            <input 
+                type="password" 
+                id="confirmar_password" 
+                name="confirmar_password" 
+                placeholder="Repetir Password"
+            >
+        </div>
+
+        <div class="campo acciones">
+            <a href="/iniciar-sesion" >Volver a Iniciar Sesión</a>
+        </div>
+
+        <div class="campo">
+            <input type="submit" class="btn btn-azul" value="Crear Cuenta">
+        </div>
+    </form>
+</main>

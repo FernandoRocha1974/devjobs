@@ -1,0 +1,51 @@
+<main class="contenedor">
+    <form action="/editar-perfil" method="POST" class="default-form" enctype="multipart/form-data">
+
+        <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input value="{{usuario.nombre}}"
+                type="text" 
+                id="nombre" 
+                name="nombre" 
+                placeholder="Tu Nombre"
+            >
+        </div>
+
+        <div class="campo">
+            <label for="email">Email</label>
+            <input value="{{usuario.email}}"
+                type="email" 
+                id="email" 
+                name="email" 
+                placeholder="Tu Email"
+            >
+        </div>
+
+        <div class="campo">
+            <label for="password">Password</label>
+            <input 
+                type="password" 
+                id="password" 
+                name="password" 
+                placeholder="Tu Password"
+            >
+        </div>
+
+        <div class="campo">
+            <label>Imagen</label>
+            <input 
+                type="file" 
+                id="imagen" 
+                name="imagen" 
+                accept=".jpg, .jpeg, .png" placeholder="Tu Imgagen de Perfil">
+
+            {{#if usuario.imagen}}
+                <img src="/uploads/perfiles/{{usuario.imagen}}" alt="Imagen Usuario" class="imagen-perfil">
+            {{/if}}
+        </div>
+
+        <div class="campo">
+            <input type="submit" value="Guardar Cambios" class="btn btn-azul">
+        </div>
+    </form>
+</main>
